@@ -176,7 +176,7 @@ describe('scripts/mutation.ts --list', () => {
       'packages/client/src/lib/utils.ts',
       'packages/client/test/unit/test-utils/render.tsx',
       'packages/store/src/test-utils/fixtures.ts',
-      'packages/calculator/vite.config.ts',
+      'packages/calculator/vitest.config.mts',
       'api/chat.ts',
       'scripts/other.ts',
     )

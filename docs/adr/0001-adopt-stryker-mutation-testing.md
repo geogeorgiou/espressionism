@@ -61,7 +61,7 @@ and runs and scores each package separately. We copy that.
 - A root `stryker.config.mjs` holds the shared settings: the Vitest runner,
   thresholds, incremental mode and reporters.
 - Each in-scope package has a thin `packages/X/stryker.config.mjs` that
-  spreads the shared settings and names its own `vite.config.ts`. A package
+  spreads the shared settings and names its own `vitest.config.mts`. A package
   that needs other thresholds overrides them there.
 - `scripts/mutation.ts` groups the `--mutate` entries by package and runs
   `stryker run` once per changed package, one after another, from inside the
@@ -155,7 +155,7 @@ These are tooling terms, not domain terms, so `GLOSSARY.md` doesn't change.
   assertion it can turn into a test.
 - One script for scope, so CI, `agent-review` and local runs agree on what gets
   mutated.
-- A score per package, against each package's own vite config, with no
+- A score per package, against each package's own Vitest config, with no
   workspace-wide Vitest setup to maintain.
 
 ### Follow-ups

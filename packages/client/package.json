@@ -52,7 +52,7 @@
     "@vitejs/plugin-react": "^6.0.1",
     "jsdom": "^30.1.3",
     "typescript": "catalog:",
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.3.0",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
     "vite-plus": "catalog:",
     "webmcp-types": "0.1.10"
   }
