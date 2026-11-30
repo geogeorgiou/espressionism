@@ -12,8 +12,8 @@ export default defineConfig({
     globals: true,
     env: { TZ: 'UTC' },
     // The file extension picks the environment: a `.test.ts` file runs in
-    // Node, a `.test.tsx` file renders components in jsdom. A `.test.ts` file
-    // that needs the DOM opts in with `// @vitest-environment jsdom`.
+    // Node, a `.test.tsx` file runs in jsdom with test/setup.ts applied. A test
+    // that needs the DOM is a `.test.tsx` file, even without JSX.
     projects: [
       {
         extends: true,
