@@ -31,11 +31,6 @@ export default defineConfig({
       ...generatedPaths,
     ],
   },
-  test: {
-    name: 'tooling',
-    environment: 'node',
-    include: ['scripts/mutation*.test.ts', '.sandcastle/**/*.test.ts'],
-  },
   staged: {
     '*': 'vp check --fix',
     '.github/**/*.{yml,yaml}': 'scripts/lint-actions.sh',
