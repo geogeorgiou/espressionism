@@ -18,7 +18,7 @@ measures how strong the tests are. Each surviving mutant is concrete work for
 
 A full mutation run is slow, grows with the codebase and says nothing about the
 change under review. This repo is also a pnpm monorepo of five packages, each
-with its own `vite.config.ts`. Stryker has no monorepo mode. Its own monorepo
+with its own `vitest.config.mts`. Stryker has no monorepo mode. Its own monorepo
 keeps one shared parent config, gives each package a thin config of its own,
 and runs and scores each package separately. We copy that.
 
